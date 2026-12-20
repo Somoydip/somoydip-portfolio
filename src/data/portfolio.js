@@ -13,7 +13,7 @@ export const profile = {
   role: 'Aspiring Product Manager | Product Analyst | Business & Data Enthusiast',
   headline: 'I turn business problems into products people actually use.',
   intro:
-    'Computer Science engineer from KIIT, working in B2B demand generation at BeFiSc — ' +
+    'Computer Science engineer from KIIT, working in B2B demand generation at BeFiSc, ' +
     'where I sit at the intersection of fintech, identity verification and growth. ' +
     'I build product teardowns, PRDs, dashboards and working software to understand ' +
     'how great products are made, measured and sold.',
@@ -28,9 +28,9 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    'I am a Computer Science and Engineering student at KIIT University with experience across product-oriented thinking, business development, GTM strategy, data analysis and technology. Most people pick a lane — engineering or business. I have deliberately worked in both, because product management lives exactly where they meet.',
+    'I am a Computer Science and Engineering student at KIIT University with experience across product-oriented thinking, business development, GTM strategy, data analysis and technology. Most people pick a lane, engineering or business. I have deliberately worked in both, because product management lives exactly where they meet.',
     'At BeFiSc, a fintech identity-verification company, I work on B2B demand generation: researching NBFC and fintech prospects, running outbound, and learning how verification and fraud-prevention products are actually bought. Before that, at Steel Authority of India Limited, I built a Material Gatepass Management System that digitised material movement tracking.',
-    'On campus I lead Kraya & Kuber, KIIT\u2019s 400+ member Marketing & Finance society, as President — running teams, recruitment drives that brought in 1,300+ registrations, and campaigns that reached 500K+ people on Instagram.',
+    'On campus I lead Kraya & Kuber, KIIT\u2019s 400+ member Marketing & Finance society, as President, running teams, recruitment drives that brought in 1,300+ registrations, and campaigns that reached 500K+ people on Instagram.',
   ],
   interests: [
     'Product Management',
@@ -46,7 +46,7 @@ export const experience = [
   {
     company: 'BeFiSc',
     role: 'Demand Generation',
-    period: '2026 — Present',
+    period: '2026 · Present',
     place: 'Noida · Fintech / Identity Verification',
     points: [
       'B2B demand generation and outbound prospecting for identity-verification and fraud-prevention products.',
@@ -68,8 +68,8 @@ export const experience = [
   },
   {
     company: 'Kraya & Kuber, KIIT University',
-    role: 'President — Marketing & Finance Society',
-    period: '2026 — Present',
+    role: 'President, Marketing & Finance Society',
+    period: '2026 · Present',
     place: 'KIIT University, Bhubaneswar',
     points: [
       'Lead a 400+ member society; manage multiple teams and coordinate cross-functional operations.',
@@ -80,14 +80,14 @@ export const experience = [
 ];
 
 /**
- * Projects — newest first. Fields:
+ * Projects, newest first. Fields:
  *  title, tagline, description, tags[], github (optional repo URL), demo (optional live URL),
  *  note (optional non-link label shown when there is no public repo),
  *  accent (hex used for the card glow), featured (bigger card)
  */
 export const projects = [
   {
-    title: 'CRED — Product Teardown + PRD',
+    title: 'CRED: Product Teardown + PRD',
     tagline: 'Why a bill-payment app is really a trust-filtered audience business',
     description:
       'Deep teardown of CRED\u2019s 750+ credit-score gate, rewards economics and lending flywheel, ' +
@@ -103,7 +103,7 @@ export const projects = [
     tagline: 'SQL + Power BI analytics for an Indian D2C brand (Mamaearth example)',
     description:
       'Interactive dashboard analysing campaign CTR, conversion rate, ROAS and inventory turnover across ' +
-      'Google, Meta, WhatsApp CRM, YouTube and influencer channels — by region and city tier. ' +
+      'Google, Meta, WhatsApp CRM, YouTube and influencer channels, by region and city tier. ' +
       'Key finding: the lowest-CTR channel delivered the best conversion and ROAS.',
     tags: ['SQL', 'Power BI', 'DAX', 'KPIs', 'Data Analysis'],
     github: 'https://github.com/Somoydip/apm-portfolio/tree/main/project-02-campaign-inventory-dashboard',
@@ -111,7 +111,7 @@ export const projects = [
     featured: true,
   },
   {
-    title: 'Reducing KYC Drop-Off — Case Study',
+    title: 'Reducing KYC Drop-Off: Case Study',
     tagline: 'Where Indian fintech onboarding leaks, and how to fix it',
     description:
       'Funnel analysis of digital KYC (mobile OTP → PAN → Aadhaar/DigiLocker → selfie → penny-drop → approval) ' +
@@ -123,7 +123,7 @@ export const projects = [
     featured: true,
   },
   {
-    title: 'NEON DECK — Party DJ Website',
+    title: 'NEON DECK: Party DJ Website',
     tagline: 'An auto-DJ that drops every song straight into its best part',
     description:
       'Pick languages, genres and favourite artists; NEON DECK builds a 25-song set from a 679-track ' +
@@ -140,7 +140,7 @@ export const projects = [
     tagline: 'Computer vision that turns gestures into spoken words',
     description:
       'Real-time hand-landmark detection with MediaPipe and OpenCV, gesture classification from finger-state ' +
-      'geometry, a hold-to-confirm sentence builder and text-to-speech output — built for accessible communication.',
+      'geometry, a hold-to-confirm sentence builder and text-to-speech output, built for accessible communication.',
     tags: ['Python', 'Computer Vision', 'MediaPipe', 'OpenCV', 'Gesture Recognition'],
     note: 'Code available on request',
     accent: '#34d399',
@@ -150,7 +150,7 @@ export const projects = [
     tagline: 'Digitising material movement at SAIL',
     description:
       'Gatepass creation, approval workflow and material in/out tracking for plant premises. ' +
-      'Java servlets + JSP on Apache Tomcat with an Oracle database — built during my SAIL IT internship.',
+      'Java servlets + JSP on Apache Tomcat with an Oracle database, built during my SAIL IT internship.',
     tags: ['Java', 'SQL', 'Oracle', 'JSP', 'Apache Tomcat'],
     note: 'Code available on request',
     accent: '#fbbf24',
@@ -187,7 +187,7 @@ export const skills = [
 ];
 
 export const achievements = [
-  { value: 400, suffix: '+', label: 'Society members led', note: 'President, Kraya & Kuber — KIIT\u2019s Marketing & Finance society' },
+  { value: 400, suffix: '+', label: 'Society members led', note: 'President, Kraya & Kuber, KIIT\u2019s Marketing & Finance society' },
   { value: 1300, suffix: '+', label: 'Recruitment registrations', note: 'Generated through society recruitment & marketing initiatives' },
   { value: 500, suffix: 'K+', label: 'Instagram reach', note: 'Campaign-led content for Kraya & Kuber events' },
   { value: 1.5, suffix: 'K+', label: 'Follower growth', decimals: 1, note: 'Organic growth during my leadership tenure' },
