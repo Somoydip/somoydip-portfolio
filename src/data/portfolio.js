@@ -136,6 +136,19 @@ export const projects = [
     featured: true,
   },
   {
+    title: 'Enterprise Agro-Industrial ERP Suite',
+    tagline: 'Rice mill ERP: gate telemetry, offline PWA and Pure FAQ CMR',
+    description:
+      'Full ERP for rice mill operations across two units: weighbridge gate console with tare-drift guardrails, ' +
+      'offline-first field procurement PWA, milling and 68% outturn tracking, Pure FAQ quality lab, CMR dispatch, ' +
+      'statutory registers and a SHA-256 audit chain. Eight role-based logins, demo PIN 1001 for Owner.',
+    tags: ['ERP', 'PWA', 'RBAC', 'JavaScript', 'Systems Design'],
+    github: 'https://github.com/Somoydip/enterprise-agro-industrial-erp',
+    demo: 'https://enterprise-agro-industrial-erp.vercel.app',
+    accent: '#4ade80',
+    featured: true,
+  },
+  {
     title: 'AI Hand Sign to Natural Language Translator',
     tagline: 'Computer vision that turns gestures into spoken words',
     description:
