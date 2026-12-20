@@ -126,7 +126,7 @@ export const projects = [
     title: 'NEON DECK: Party DJ Website',
     tagline: 'An auto-DJ that drops every song straight into its best part',
     description:
-      'Pick languages, genres and favourite artists; NEON DECK builds a 25-song set from a 1000-track ' +
+      'Pick languages, genres and favourite artists; NEON DECK builds a 50-song set from a 1000-track ' +
       'catalogue (Hindi, Punjabi, Haryanvi, Bengali, Tamil, Telugu) and crossfades hook-to-hook between two decks, ' +
       'with an ambient glow that reflects each video\u2019s colours. Live and mobile-ready.',
     tags: ['JavaScript', 'YouTube API', 'Product Design', 'Web App'],
