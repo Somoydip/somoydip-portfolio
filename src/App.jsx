@@ -4,8 +4,8 @@ import { About, Achievements, Experience, Projects, Skills } from './components/
 import Contact, { Footer } from './components/Contact.jsx';
 
 /**
- * Somoydip Chakraborty — personal portfolio.
- * All content lives in src/data/portfolio.js — edit that file, not these components.
+ * Somoydip Chakraborty, personal portfolio.
+ * All content lives in src/data/portfolio.js, edit that file, not these components.
  */
 export default function App() {
   return (
