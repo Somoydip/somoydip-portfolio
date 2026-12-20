@@ -131,7 +131,7 @@ export const projects = [
       'with an ambient glow that reflects each video\u2019s colours. Live and mobile-ready.',
     tags: ['JavaScript', 'YouTube API', 'Product Design', 'Web App'],
     github: 'https://github.com/Somoydip/apm-portfolio/tree/main/project-04-dj-party-playlist',
-    demo: 'https://somoydip.github.io/apm-portfolio/project-04-dj-party-playlist/index.html',
+    demo: 'https://neon-deck-sandy.vercel.app',
     accent: '#a78bfa',
     featured: true,
   },
