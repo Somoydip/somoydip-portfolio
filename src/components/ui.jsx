@@ -16,7 +16,7 @@ export function Reveal({ children, delay = 0, className = '' }) {
   );
 }
 
-/** Small mono eyebrow label above section headings, e.g. "01 — ABOUT". */
+/** Small mono eyebrow label above section headings, e.g. "01 · ABOUT". */
 export function Eyebrow({ children }) {
   return (
     <p className="font-mono text-xs tracking-[0.35em] text-[#c6f000] uppercase">{children}</p>

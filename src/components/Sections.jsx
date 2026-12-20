@@ -8,7 +8,7 @@ export function About() {
   return (
     <section id="about" className="scroll-mt-28 py-28">
       <div className={wrap}>
-        <SectionHeading eyebrow="01 — About" title="Engineer by training," accent="product thinker by choice" />
+        <SectionHeading eyebrow="01 · About" title="Engineer by training," accent="product thinker by choice" />
         <div className="mt-12 grid gap-12 lg:grid-cols-[1.3fr_0.7fr]">
           <div className="space-y-6 text-lg leading-relaxed text-[#c9c9d6]">
             {about.paragraphs.map((p, i) => (
@@ -28,7 +28,7 @@ export function About() {
               </ul>
               <div className="mt-7 flex items-start gap-3 rounded-2xl bg-[#c6f000]/8 p-4 text-sm text-[#d8e6b0]">
                 <GraduationCap className="mt-0.5 shrink-0 text-[#c6f000]" size={18} />
-                B.Tech, Computer Science &amp; Engineering — KIIT University. Currently in industry at BeFiSc, Noida.
+                B.Tech, Computer Science &amp; Engineering, KIIT University. Currently in industry at BeFiSc, Noida.
               </div>
             </div>
           </Reveal>
@@ -42,7 +42,7 @@ export function Experience() {
   return (
     <section id="experience" className="scroll-mt-28 border-t border-white/6 bg-[#08080c] py-28">
       <div className={wrap}>
-        <SectionHeading eyebrow="02 — Experience" title="Where I've" accent="worked & led" />
+        <SectionHeading eyebrow="02 · Experience" title="Where I've" accent="worked & led" />
         <div className="relative mt-16 space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[7px] before:w-px before:bg-gradient-to-b before:from-[#c6f000]/70 before:via-white/15 before:to-transparent sm:before:left-1/2">
           {experience.map((job, i) => (
             <Reveal key={job.company} delay={0.05}>
@@ -137,10 +137,10 @@ export function Projects() {
     <section id="projects" className="relative scroll-mt-28 overflow-hidden py-28">
       <div className="absolute top-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#c6f000]/6 blur-[140px]" aria-hidden />
       <div className={`${wrap} relative`}>
-        <SectionHeading eyebrow="03 — Projects" title="Work I'm" accent="proud to defend" />
+        <SectionHeading eyebrow="03 · Projects" title="Work I'm" accent="proud to defend" />
         <Reveal delay={0.1}>
           <p className="mt-6 max-w-2xl text-lg text-[#b9b9c9]">
-            Product case studies and working software — public projects link to real code and documents on GitHub.
+            Product case studies and working software. Public projects link to real code and documents on GitHub.
             Ask me about any decision in them; that&apos;s the point.
           </p>
         </Reveal>
@@ -158,7 +158,7 @@ export function Skills() {
   return (
     <section id="skills" className="scroll-mt-28 border-t border-white/6 bg-[#08080c] py-28">
       <div className={wrap}>
-        <SectionHeading eyebrow="04 — Skills" title="The" accent="toolkit" />
+        <SectionHeading eyebrow="04 · Skills" title="The" accent="toolkit" />
         <div className="mt-14 grid gap-6 sm:grid-cols-2">
           {skills.map((group, i) => (
             <Reveal key={group.category} delay={i * 0.07}>
@@ -191,7 +191,7 @@ export function Achievements() {
     <section id="achievements" className="relative scroll-mt-28 overflow-hidden py-28">
       <div className="absolute -bottom-32 left-[-8%] h-[380px] w-[380px] rounded-full bg-cyan-400/8 blur-[120px]" aria-hidden />
       <div className={`${wrap} relative`}>
-        <SectionHeading eyebrow="05 — Leadership" title="Numbers from" accent="leading people" />
+        <SectionHeading eyebrow="05 · Leadership" title="Numbers from" accent="leading people" />
         <Reveal delay={0.1}>
           <p className="mt-6 flex max-w-2xl items-start gap-3 text-lg text-[#b9b9c9]">
             <Users className="mt-1 shrink-0 text-[#c6f000]" size={20} />

@@ -4,7 +4,7 @@ import { profile } from '../data/portfolio.js';
 import { Reveal, SectionHeading } from './ui.jsx';
 
 /**
- * Contact form — no backend required.
+ * Contact form, no backend required.
  * On submit it composes an email in the visitor's own mail app (mailto),
  * addressed to profile.email with the name/message pre-filled.
  * To switch to a form service later (Formspree, Web3Forms, etc.),
@@ -18,7 +18,7 @@ export default function Contact() {
     e.preventDefault();
     const subject = encodeURIComponent(`Portfolio enquiry from ${form.name || 'a visitor'}`);
     const body = encodeURIComponent(
-      `${form.message}\n\n— ${form.name}\n${form.email}`,
+      `${form.message}\n\n- ${form.name}\n${form.email}`,
     );
     window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
     setSent(true);
@@ -32,7 +32,7 @@ export default function Contact() {
       <div className="absolute -top-24 right-[-6%] h-[360px] w-[360px] rounded-full bg-[#c6f000]/10 blur-[120px]" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-2">
         <div>
-          <SectionHeading eyebrow="06 — Contact" title="Let's build" accent="something" />
+          <SectionHeading eyebrow="06 · Contact" title="Let's build" accent="something" />
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-[#b9b9c9]">
               Hiring for an APM or Product Analyst role, building a fintech product, or just want to argue
@@ -82,7 +82,7 @@ export default function Contact() {
             </button>
             <p className="mt-4 text-center text-xs text-[#8b8b9e]">
               {sent
-                ? 'Your mail app should have opened with the message ready — just press send there.'
+                ? 'Your mail app should have opened with the message ready, just press send there.'
                 : 'Opens your mail app with the message pre-filled. Nothing is stored on this site.'}
             </p>
           </form>
