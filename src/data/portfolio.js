@@ -149,6 +149,19 @@ export const projects = [
     featured: true,
   },
   {
+    title: 'Personal Brand Website',
+    tagline: 'Fintech-style personal brand site, built and shipped live',
+    description:
+      'Premium personal brand website in a deep green and lime fintech design language: floating header, ' +
+      'rotating hero, project marquee, sticky how-it-works, use-case tabs, FAQ and contact form. ' +
+      'Fully responsive with a working mobile menu and reduced-motion support.',
+    tags: ['Web Design', 'JavaScript', 'Personal Brand', 'Responsive'],
+    github: 'https://github.com/Somoydip/somoydip-brand-site',
+    demo: 'https://somoydip-brand-site.vercel.app',
+    accent: '#a9e04e',
+    featured: true,
+  },
+  {
     title: 'AI Hand Sign to Natural Language Translator',
     tagline: 'Computer vision that turns gestures into spoken words',
     description:
